@@ -1,6 +1,7 @@
 # Fogrexon
 
 site: [https://fogrex.com](https://fogrex.com)
+models: [https://fogrexon.github.io/models/](https://fogrexon.github.io/models/)
 
 <p align="left"> 
   <a href="https://github.com/Fogrexon/Fogrexon/">
